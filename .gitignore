@@ -1,0 +1,48 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Datasets
+data/raw/
+data/processed/
+*.csv
+*.xlsx
+*.parquet
+
+# Trained machine learning models
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.onnx
+artifacts/
+
+# Sensitive information
+.env
+.env.*
+!.env.example
+secrets.toml
+credentials.json
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Temporary files and logs
+*.log
+*.tmp
+*.zip
+
+# Operating system files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,112 @@
+{
+  "districts": [
+    "AHMEDNAGAR",
+    "AKOLA",
+    "AMRAVATI",
+    "AURANGABAD",
+    "BEED",
+    "BHANDARA",
+    "BULDHANA",
+    "CHANDRAPUR",
+    "DHULE",
+    "GADCHIROLI",
+    "GONDIA",
+    "HINGOLI",
+    "JALGAON",
+    "JALNA",
+    "KOLHAPUR",
+    "LATUR",
+    "MUMBAI",
+    "MUMBAI SUBURBAN",
+    "NAGPUR",
+    "NANDED",
+    "NANDURBAR",
+    "NASHIK",
+    "OSMANABAD",
+    "PALGHAR",
+    "PARBHANI",
+    "PUNE",
+    "RAIGAD",
+    "RATNAGIRI",
+    "SANGLI",
+    "SATARA",
+    "SINDHUDURG",
+    "SOLAPUR",
+    "THANE",
+    "WARDHA",
+    "WASHIM",
+    "YAVATMAL"
+  ],
+  "seasons": [
+    "Kharif",
+    "Rabi",
+    "Summer",
+    "Autumn",
+    "Whole Year"
+  ],
+  "crops_by_season": {
+    "Autumn": [
+      "Maize"
+    ],
+    "Kharif": [
+      "Arhar/Tur",
+      "Bajra",
+      "Castor seed",
+      "Gram",
+      "Groundnut",
+      "Jowar",
+      "Maize",
+      "Moong(Green Gram)",
+      "Niger seed",
+      "Other Cereals",
+      "Other Kharif pulses",
+      "Other oilseeds",
+      "Ragi",
+      "Rice",
+      "Sesamum",
+      "Small millets",
+      "Soyabean",
+      "Sugarcane",
+      "Sunflower",
+      "Urad"
+    ],
+    "Rabi": [
+      "Gram",
+      "Jowar",
+      "Linseed",
+      "Maize",
+      "Other Cereals",
+      "Other Rabi pulses",
+      "Other oilseeds",
+      "Rapeseed &Mustard",
+      "Safflower",
+      "Sesamum",
+      "Small millets",
+      "Sunflower",
+      "Wheat"
+    ],
+    "Summer": [
+      "Groundnut",
+      "Maize",
+      "Moong(Green Gram)",
+      "Other Cereals",
+      "Other Summer Pulses",
+      "Other oilseeds",
+      "Rice",
+      "Sesamum",
+      "Small millets",
+      "Sunflower"
+    ],
+    "Whole Year": [
+      "Banana",
+      "Onion",
+      "Sugarcane",
+      "Tobacco"
+    ]
+  },
+  "historical_years": [
+    1997,
+    2019
+  ],
+  "source": "Historical Maharashtra crop production CSV (category labels only)"
+}
